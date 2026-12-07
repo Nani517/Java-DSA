@@ -8,6 +8,7 @@ Java DSA solution from LeetCode, GFG and HackerRank
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Nani517/Java-DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Nani517/Java-DSA/tree/main/0015-3sum/) | Medium |
+| [0042-trapping-rain-water](https://github.com/Nani517/Java-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/Nani517/Java-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Nani517/Java-DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/Nani517/Java-DSA/tree/main/0485-max-consecutive-ones/) | Easy |
@@ -47,6 +48,7 @@ Java DSA solution from LeetCode, GFG and HackerRank
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Nani517/Java-DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Nani517/Java-DSA/tree/main/0015-3sum/) | Medium |
+| [0042-trapping-rain-water](https://github.com/Nani517/Java-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/Nani517/Java-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Nani517/Java-DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 ## Sorting
@@ -66,4 +68,16 @@ Java DSA solution from LeetCode, GFG and HackerRank
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Nani517/Java-DSA/tree/main/0011-container-with-most-water/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/Nani517/Java-DSA/tree/main/0042-trapping-rain-water/) | Hard |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/Nani517/Java-DSA/tree/main/0042-trapping-rain-water/) | Hard |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/Nani517/Java-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 <!---LeetCode Topics End-->
