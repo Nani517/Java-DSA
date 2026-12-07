@@ -6,6 +6,7 @@ Java DSA solution from LeetCode, GFG and HackerRank
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/Nani517/Java-DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Nani517/Java-DSA/tree/main/0015-3sum/) | Medium |
 | [0075-sort-colors](https://github.com/Nani517/Java-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Nani517/Java-DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -44,6 +45,7 @@ Java DSA solution from LeetCode, GFG and HackerRank
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/Nani517/Java-DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Nani517/Java-DSA/tree/main/0015-3sum/) | Medium |
 | [0075-sort-colors](https://github.com/Nani517/Java-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Nani517/Java-DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -60,4 +62,8 @@ Java DSA solution from LeetCode, GFG and HackerRank
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Nani517/Java-DSA/tree/main/0075-sort-colors/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0011-container-with-most-water](https://github.com/Nani517/Java-DSA/tree/main/0011-container-with-most-water/) | Medium |
 <!---LeetCode Topics End-->
