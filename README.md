@@ -6,6 +6,7 @@ Java DSA solution from LeetCode, GFG and HackerRank
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Nani517/Java-DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/Nani517/Java-DSA/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/Nani517/Java-DSA/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/Nani517/Java-DSA/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
@@ -30,6 +31,7 @@ Java DSA solution from LeetCode, GFG and HackerRank
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Nani517/Java-DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/Nani517/Java-DSA/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Nani517/Java-DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Prefix Sum
@@ -37,4 +39,8 @@ Java DSA solution from LeetCode, GFG and HackerRank
 | ------- | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/Nani517/Java-DSA/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Nani517/Java-DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Nani517/Java-DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 <!---LeetCode Topics End-->
