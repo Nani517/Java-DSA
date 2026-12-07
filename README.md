@@ -7,6 +7,7 @@ Java DSA solution from LeetCode, GFG and HackerRank
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/Nani517/Java-DSA/tree/main/0015-3sum/) | Medium |
+| [0075-sort-colors](https://github.com/Nani517/Java-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Nani517/Java-DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/Nani517/Java-DSA/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/Nani517/Java-DSA/tree/main/0713-subarray-product-less-than-k/) | Medium |
@@ -44,9 +45,19 @@ Java DSA solution from LeetCode, GFG and HackerRank
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/Nani517/Java-DSA/tree/main/0015-3sum/) | Medium |
+| [0075-sort-colors](https://github.com/Nani517/Java-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Nani517/Java-DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/Nani517/Java-DSA/tree/main/0015-3sum/) | Medium |
+| [0075-sort-colors](https://github.com/Nani517/Java-DSA/tree/main/0075-sort-colors/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/Nani517/Java-DSA/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/Nani517/Java-DSA/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
